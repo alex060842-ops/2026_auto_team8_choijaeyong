@@ -1,5 +1,5 @@
 # 2026_auto_team8_choijaeyong
-8조 oreo's
+8조 oreo o's
 팀장 최재용
 팀원 박성현,김지환,박민석,박형빈
 
