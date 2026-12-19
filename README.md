@@ -99,9 +99,9 @@ ros2 launch ~/f1tenth_models/camera_lidar.launch.py drive:=true
 
 
 # 자유주제
-정지명령과 서행 명령 수행
-빨간색 정지 표지판 감지 즉시 3초 정지후 재출발
-파란색 서행 표지판 감지시 속도 서행하며 주행
+- 정지명령과 서행 명령 수행
+- 빨간색 정지 표지판 감지 즉시 3초 정지후 재출발
+- 파란색 서행 표지판 감지시 속도 서행하며 주행
 
 # 터미널 1 — 기존 주행 명령 생성
 ros2 launch ~/f1tenth_models/camera_lidar.launch.py drive:=false
