@@ -78,6 +78,7 @@ ros2 launch spinnaker_camera_driver driver_node.launch.py \
 camera_type:=blackfly_s serial:="'25320905'"
 
 
+
 라이더
 source ~/ydlidar_ws/install/setup.bash
 ros2 launch ydlidar_ros2_driver ydlidar_launch.py
