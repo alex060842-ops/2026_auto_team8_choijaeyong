@@ -69,9 +69,10 @@ F1TENTH 1/10 스케일 차량으로 바닥 테이프 차선 구간과 장애물�
 
 
 
-코드 실행방법--> 4개창 열어서 ssh 연결후 명령어 각각 실행
+# 코드 실행방법--> 4개창 열어서 ssh 연결후 명령어 각각 실행
 
-카메라
+
+# 카메라
 source /opt/ros/humble/setup.bash
 
 ros2 launch spinnaker_camera_driver driver_node.launch.py \
@@ -79,21 +80,29 @@ camera_type:=blackfly_s serial:="'25320905'"
 
 
 
-라이더
+
+# 라이더
 source ~/ydlidar_ws/install/setup.bash
 ros2 launch ydlidar_ros2_driver ydlidar_launch.py
 
-bringup
+
+
+# bringup
 source ~/f1tenth_ws/install/setup.bash
 ros2 launch f1tenth_stack bringup_launch.py
 
 
-실행
+
+# 실행
 ros2 launch ~/f1tenth_models/camera_lidar.launch.py drive:=true
 
 
 
-자유주제
+# 자유주제
+정지명령과 서행 명령 수행
+빨간색 정지 표지판 감지 즉시 3초 정지후 재출발
+파란색 서행 표지판 감지시 속도 서행하며 주행
+
 # 터미널 1 — 기존 주행 명령 생성
 ros2 launch ~/f1tenth_models/camera_lidar.launch.py drive:=false
 
